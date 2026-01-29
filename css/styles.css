@@ -1,0 +1,47 @@
+body {
+    background-color: aquamarine;
+    margin: 0%;
+    padding: 0%;
+}
+
+.container-fluid {
+    height: 100px;
+    background-color: antiquewhite;
+    align-content: center;
+    text-align: center;
+}
+
+.formulario {
+    background-color: beige;
+    height: 845px;
+    display: flex;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+}
+
+.carrito {
+    background-color: cadetblue;
+    height: 845px;
+}
+
+.col-8,
+.col-4 {
+    padding: 0px;
+}
+
+.form-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%;
+    margin-left: 20px;
+}
+
+.title-card{
+    text-align: center;
+    
+}
+.total-carrito{
+    top : 400px;
+}
